@@ -1,0 +1,161 @@
+<resources>
+    <string name="app_name">Clap To Find My Phone</string>
+
+    <!-- Ad Mobs   -->
+    <string name="app_id" translatable="false">ca-app-pub-7651324916149866~7249750651</string>
+    <string name="banner_id" translatable="false">ca-app-pub-7651324916149866/6360174967</string>
+    <string name="interstitial_id" translatable="false">ca-app-pub-7651324916149866/3557115327</string>
+    <string name="open_add_id" translatable="false">ca-app-pub-7651324916149866/4623587315</string>
+
+    <string name="title_onboarding_1">Clap or Whistle to Find Your \n Phone</string>
+    <string name="description_onboarding_1">Here is an open-source project which shows sweet &amp; original onboarding ViewPagers that follows Material Design Guidelines</string>
+
+    <string name="title_onboarding_2">Locate Phone with the \n Ultra-Bright Flash and Sound</string>
+    <string name="description_onboarding_2">We use Lottie Animations on our Intro to make it interactive &amp; pleasant. Did you already tried it ? If no, let\'s start now. It\'s just awesome</string>
+
+    <string name="title_onboarding_3">Easy to Use</string>
+    <string name="description_onboarding_3">Our mission is to make useful &amp; subtle apps. We love help people to save time with open-source stuffs, but we also make life easier by creating new things. Good Coding!</string>
+
+
+    <string name="start">Start</string>
+    <string name="skip">Skip</string>
+    <string name="finish">finish</string>
+    <string name="next">Next</string>
+    <string name="back">back</string>
+    <string name="main_activity">Main Activity</string>
+    <string name="ask_permission">Ask Permission</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_home">Home</string>
+    <string name="title_settings">Settings</string>
+    <string name="tap_to_activate">Tap to activate</string>
+    <string name="tap_to_deactivate">Tap to deactivate</string>
+    <string name="clap_finder">Clap Finder</string>
+    <string name="click_to_activate">Click to Activate</string>
+    <string name="clap_or_whistle">Clap or Whistle to find your phone</string>
+    <string name="how_to_use">How To Use</string>
+    <string name="sound">Sound</string>
+    <string name="flash_mode">Flash Mode</string>
+    <string name="vibration_mode">Vibration Mode</string>
+    <string name="more_settings">More Settings</string>
+    <string name="apply">Apply</string>
+    <string name="volume">Volume</string>
+    <string name="duration">Duration</string>
+    <string name="five_seconds">5 Seconds</string>
+    <string name="five_s">5s</string>
+    <string name="ten_s">10s</string>
+    <string name="thirty_s">30s</string>
+    <string name="one_m">1m</string>
+    <string name="ten_seconds">10 Seconds</string>
+    <string name="thirty_seconds">30 Seconds</string>
+    <string name="one_minute">1 Minute</string>
+    <string name="tap_to_play_sound">Tap to Play Sound</string>
+    <string name="stream_air_horn">Stream Air Horn</string>
+    <string name="jingle_bell">Jingle Bell</string>
+    <string name="spooky_halloween">Spooky Halloween</string>
+    <string name="gunfire">Gunfire</string>
+    <string name="piano">piano</string>
+    <string name="cow">Cow</string>
+    <string name="police_alarm">Police Alarm</string>
+    <string name="lion_roar">Lion Roar</string>
+    <string name="i_am_here">I am Here</string>
+    <string name="train_horn">Train Horn</string>
+    <string name="phone_ring">Phone Ring</string>
+    <string name="ambulance">Ambulance</string>
+    <string name="get_started">Get Started</string>
+    <string name="language">Language</string>
+    <string name="save">Save</string>
+    <string name="english">English</string>
+    <string name="arabic">Arabic</string>
+    <string name="chinese">Chinese</string>
+    <string name="french">French</string>
+    <string name="japanese">Japanese</string>
+    <string name="dutch">Dutch</string>
+    <string name="polish">Polish</string>
+    <string name="norwegian">Norwegian</string>
+    <string name="hindi">Hindi</string>
+    <string name="romanian">Romanian</string>
+    <string name="italian">Italian</string>
+    <string name="indonesian">Indonesian</string>
+    <string name="urdu">Urdu</string>
+    <string name="malay">Malay</string>
+    <string name="korean">Korean</string>
+    <string name="russian">Russian</string>
+    <string name="turkish">Turkish</string>
+    <string name="spanish">Spanish</string>
+    <string name="portuguese">Portuguese</string>
+    <string name="ukrainian">Ukrainian</string>
+    <string name="vietnamese">Vietnamese</string>
+    <string name="thai">Thai</string>
+    <string name="remove_ads">Remove ADs</string>
+    <string name="remove_all_ads">Remove all ads in the Application.</string>
+    <string name="rate_us">Rate Us</string>
+    <string name="feedback">Feedback</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="about_us">About Us</string>
+    <string name="version">Version</string>
+    <string name="version_number">v1.0.13</string>
+    <string name="sound_sensitivity">Sound Sensitivity</string>
+    <string name="very_high_sensitivity">Very High Sensitivity</string>
+    <string name="high_Sensitivity">High Sensitivity</string>
+    <string name="average_sensitivity">Average Sensitivity</string>
+    <string name="schedule">Schedule-Deactivate Feature</string>
+    <string name="start_time">00:00</string>
+    <string name="end">End</string>
+    <string name="tap_the_activation_button">1. Tap the Activation Button</string>
+    <string name="clap_or_whistle_when">2. Clap or Whistle When You can’t Find Your Phone</string>
+    <string name="the_app_will">3. The App will Detect the Sound of Clapping or Whistling and Start Ringing</string>
+    <string name="you_can_adjust">4. You can Adjust the Volume Select a Sound Panel</string>
+    <string name="successfully_find_your_phone">Successfully Find Your Phone!</string>
+    <string name="stop">Stop</string>
+    <string name="please_give_five">Give Five-Star Praise if You Like it!</string>
+    <string name="we_always_happy">We are always happy to improve your\nexperience.</string>
+    <string name="rate">Rate Us</string>
+    <string name="rate_on_play_store">Rate on Google Play</string>
+    <string name="permission_required">Permission Required</string>
+    <string name="please_allow">Please allow permission to active “ Find My Phone” Feature.</string>
+    <string name="con">Continue</string>
+    <string name="successfully_activated">Successfully Activated Clap or Whistle to Find Phone Mode</string>
+    <string name="okay">Okay</string>
+    <string name="low">Low</string>
+    <string name="medium">Medium</string>
+    <string name="high">High</string>
+    <string name="horn">Horn</string>
+    <string name="halloween">Halloween</string>
+    <string name="action_contains_advertisement">This action might contains advertisement</string>
+    <string name="clap_to_find_my_device">Clap to Find <font fgcolor="#169C67">My Device</font></string>
+    <string name="get_3_days">Get 3-Days Free Trail</string>
+    <string name="unlock_all_feature">Unlock all feature</string>
+    <string name="clap_to_find_phone">Clap To Find Phone</string>
+    <string name="pro">PRO</string>
+    <string name="basic">Basic</string>
+    <string name="whistle_to_find">Whistle to Find Phone</string>
+    <string name="open_all_sound">Open all Sounds</string>
+    <string name="remove_all_ads_new">Remove All Ads</string>
+    <string name="try_3_days">Try 3-Days Free, Then %1$s/week</string>
+    <string name="no_upfront">No Upfront Payment Required</string>
+    <string name="start_3_days">Start 3 Days Free Trail</string>
+    <string name="subscribe_auto"><![CDATA[Subscribe auto-renews & cancel anytime]]></string>
+    <string name="terms_of_use">Terms of Use</string>
+    <string name="are_you_sure">Are you sure?</string>
+    <string name="do_you_want_to_close">Do you want to close the application?</string>
+    <string name="cancel">Cancel</string>
+    <string name="exit">Exit</string>
+    <string name="update_app_started">App Update Started</string>
+
+    <array name="array_dot_inactive">
+        <item>@color/light_gray</item>
+        <item>@color/light_gray</item>
+        <item>@color/light_gray</item>
+        <item>@color/light_gray</item>
+        <item>@color/light_gray</item>
+    </array>
+
+    <array name="array_dot_active">
+        <item>@color/white</item>
+        <item>@color/white</item>
+        <item>@color/white</item>
+        <item>@color/white</item>
+        <item>@color/white</item>
+    </array>
+</resources>

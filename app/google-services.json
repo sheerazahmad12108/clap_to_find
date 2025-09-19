@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "388643289753",
+    "project_id": "clap-to-find-1d825",
+    "storage_bucket": "clap-to-find-1d825.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:388643289753:android:aff90a9dec74698b1e9608",
+        "android_client_info": {
+          "package_name": "com.connect.clap.to.find.my.phone.finder.mobile.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDT2CDmzlF8ciU3kvGrTZQh-43Ob2qD9pk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
